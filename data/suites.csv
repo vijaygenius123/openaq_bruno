@@ -1,0 +1,5 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","221","res.status eq 200","","2027-01-02","passed","2027-01-02","","Locations","Locations",""
+"","220","res.body.results isArray","","2027-01-02","passed","2027-01-02","","Measurement","Measurement",""
+"","220","res.status eq 200","","2027-01-02","passed","2027-01-02","","Measurement","Measurement",""
+"","221","res.body.results isArray","","2027-01-02","passed","2027-01-02","","Locations","Locations",""
